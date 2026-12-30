@@ -1,0 +1,38 @@
+COLLINE MORENICHE RALLY - v1.0 (pacchetto pronto per Assetto Corsa)
+====================================================================
+
+Questa cartella contiene la pista gia' pronta per Assetto Corsa:
+anello_demo.kn5 + scenery_streetview.kn5 (scenery completo Street View 360°,
+griglia da 12 auto, corsia box sterrata con sbarra aperta e linee IA).
+
+INSTALLAZIONE
+-------------
+1. Chiudi Assetto Corsa e Content Manager.
+2. Copia la cartella  content\tracks\colline_moreniche_rally  dentro:
+
+   ...\Steam\steamapps\common\assettocorsa\content\tracks\
+
+   (in Content Manager: Impostazioni -> Content Manager -> Integrazione, oppure
+   usa "Installa pista da cartella" selezionando la cartella della pista).
+   Alla fine devi avere:
+   content\tracks\colline_moreniche_rally\anello_demo.kn5
+3. Avvia Content Manager e cerca:  Colline Moreniche Rally - v1.0 (Anello)
+
+IMPOSTAZIONI CONSIGLIATE
+------------------------
+- Custom Shaders Patch (CSP) v0.2.4 o piu' recente.
+- Extended Physics attiva nella schermata Drive.
+- Auto da rally con gomme da sterrato o miste.
+
+CONTENUTI v1.0
+--------------
+- Anello asfaltato 5.966 km (Strada San Pietro, Strada Zerbi, SP74 Moscatello)
+  con track limits sulle deviazioni sterrate e sui campi fuori pista.
+- Corsia box sterrata fisica (1PITLANE_gravel, IS_PITLANE=1) a sinistra della
+  linea di partenza con sbarra aperta, cartello BOX/PIT LANE e 12 box dedicati.
+- Griglia sfalsata da 12 auto con linea di partenza/arrivo a scacchi e 3 settori
+  ordinati (AC_TIME_0 -> AC_TIME_1 -> AC_TIME_2).
+- Linee IA binarie v7 pronte: demo_loop_cw\ai\fast_lane.ai e pit_lane.ai.
+- Ambientazione Street View 360°: chiesetta, cascine e cancelli in ferro
+  battuto, ingressi Fattoria Pepe, serre Vivaio K, mosaico campi agricoli,
+  boschi OSM, birilli rally agli imbocchi e orizzonte Prealpi 360°.

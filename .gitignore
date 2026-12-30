@@ -1,0 +1,12 @@
+# Output di compilazione rigenerabili
+sorgenti/_tools/AllFullLoop.cs
+sorgenti/_tools/AllFullLoop.dll
+sorgenti/_tools/*.dll
+sorgenti/tracks/
+
+# File temporanei di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

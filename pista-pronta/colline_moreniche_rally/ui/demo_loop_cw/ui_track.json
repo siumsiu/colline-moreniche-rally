@@ -1,0 +1,28 @@
+{
+  "name": "Colline Moreniche Rally – v1.0 (Anello)",
+  "description": "Anello stradale e tratti sterrati tra Monzambano e Ponti sul Mincio (Colline Moreniche del Garda, Lombardia). Dislivelli reali su SP74, Colombara Melchiori, Albera, Cisari, Relais La Piana e Strada San Pietro. Per la migliore fisica sterrato attiva CSP SurfacesFX ed Extended Physics.",
+  "tags": [
+    "rally",
+    "italy",
+    "lombardia",
+    "moreniche",
+    "mixed surface",
+    "gravel",
+    "tarmac",
+    "pitlane",
+    "ai"
+  ],
+  "geotags": [
+    "lat",
+    "lon"
+  ],
+  "country": "Italy",
+  "city": "Monzambano / Ponti sul Mincio (MN)",
+  "length": "5966",
+  "width": "7.0m",
+  "pitboxes": "12",
+  "run": "anti-clockwise",
+  "author": "Chri",
+  "version": "1.0",
+  "year": 2026
+}
